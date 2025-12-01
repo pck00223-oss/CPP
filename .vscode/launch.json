@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug executor",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/executor.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/mingw64/bin/gdb.exe",
+            "externalConsole": false,
+            "preLaunchTask": "cmake-build"
+        }
+    ]
+}
